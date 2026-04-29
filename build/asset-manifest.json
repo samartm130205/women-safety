@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/women-safety/static/css/main.0590c480.css",
+    "main.js": "/women-safety/static/js/main.47c074af.js",
+    "index.html": "/women-safety/index.html",
+    "main.0590c480.css.map": "/women-safety/static/css/main.0590c480.css.map",
+    "main.47c074af.js.map": "/women-safety/static/js/main.47c074af.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0590c480.css",
+    "static/js/main.47c074af.js"
+  ]
+}
